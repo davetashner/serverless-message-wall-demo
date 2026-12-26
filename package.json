@@ -1,14 +1,20 @@
 {
-  "name": "serverless-message-wall-demo",
-  "version": "1.0.0",
-  "private": true,
   "description": "Serverless message wall demo with Crossplane and ConfigHub",
-  "scripts": {
-    "prepare": "husky"
-  },
   "devDependencies": {
     "@commitlint/cli": "^19.0.0",
     "@commitlint/config-conventional": "^19.0.0",
     "husky": "^9.0.0"
-  }
+  },
+  "name": "serverless-message-wall-demo",
+  "overrides": {
+    "ajv": ">=8.18.0",
+    "fast-uri": ">=4.0.1",
+    "js-yaml": ">=4.3.2",
+    "semver": ">=5.7.3"
+  },
+  "private": true,
+  "scripts": {
+    "prepare": "husky"
+  },
+  "version": "1.0.0"
 }
